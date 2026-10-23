@@ -16,7 +16,10 @@
   <meta property="og:description" content="Googleの AI plus でも colab がProになる
 この辺のインスタンスを使えるようになるのでおすすめ
 以下のようなスクリプト走らせてローカルで動画生成してみた
-colab-setup">
+colab-setup
+ちなみに
+sshでつなげるときはこんな感じで LD_LIBRARY_PATH を変えたほうが良い
+Host colab User root ProxyCommand colab ssh --proxy-mode -s colab StrictHostKeyChecking no UserKnownHostsFile /dev/null RequestTTY yes RemoteCommand export LD_LIBRARY_PATH=/usr/lib64-nvidia${LD_LIBRARY_PATH:&#43;:$LD_LIBRARY_PATH}; cd /content 2&gt;/dev/null; exec bash -l ">
   <meta property="og:locale" content="ja">
   <meta property="og:type" content="article">
     <meta property="article:section" content="post">
@@ -52,6 +55,16 @@ colab-setup">
 <p><a href="https://img.cloud.yaasita.net/2026/colab-gpu.png"><img src="https://img.cloud.yaasita.net/2026/colab-gpu.png" alt="colab-gpu"></a></p>
 <p>以下のようなスクリプト走らせてローカルで動画生成してみた</p>
 <p><a href="https://img.cloud.yaasita.net/2026/colab-setup.sh">colab-setup</a></p>
+<p>ちなみに<br>
+sshでつなげるときはこんな感じで LD_LIBRARY_PATH を変えたほうが良い</p>
+<pre><code>Host colab
+  User root
+  ProxyCommand colab ssh --proxy-mode -s colab
+  StrictHostKeyChecking no
+  UserKnownHostsFile /dev/null
+  RequestTTY yes
+  RemoteCommand export LD_LIBRARY_PATH=/usr/lib64-nvidia${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}; cd /content 2&gt;/dev/null; exec bash -l
+</code></pre>
 
   </div>
   <footer>
@@ -78,6 +91,11 @@ colab-setup">
           <a href="https://yaasita.github.io/2026/09/22/ps1/">自分のbashrcに書くPS1設定</a>
         </div>
         
+        
+        <div id="pagenavigation-prev">
+          <span class="pagenav-label">Next</span>
+          <a href="https://yaasita.github.io/2026/10/24/ps2cheat/">PS2の改造コードをPCSX2で使えるようにする</a>
+        </div>
         
       </div>
       
@@ -133,7 +151,7 @@ colab-setup">
         </li>
         
         <li>
-          <a href="/categories/game"><span></span>game (69)</a>
+          <a href="/categories/game"><span></span>game (70)</a>
         </li>
         
         <li>
@@ -256,7 +274,7 @@ colab-setup">
         </li>
         
         <li>
-          <a href="/archives/2026"><span></span>2026 (10)</a>
+          <a href="/archives/2026"><span></span>2026 (11)</a>
         </li>
         
       </ul>

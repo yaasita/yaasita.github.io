@@ -13,7 +13,7 @@
       <link>https://yaasita.github.io/2026/09/24/colab/</link>
       <pubDate>Thu, 24 Sep 2026 01:04:24 +0900</pubDate>
       <guid>https://yaasita.github.io/2026/09/24/colab/</guid>
-      <description>Googleの AI plus でも colab がProになる&#xA;この辺のインスタンスを使えるようになるのでおすすめ&#xA;以下のようなスクリプト走らせてローカルで動画生成してみた&#xA;colab-setup</description>
+      <description>Googleの AI plus でも colab がProになる&#xA;この辺のインスタンスを使えるようになるのでおすすめ&#xA;以下のようなスクリプト走らせてローカルで動画生成してみた&#xA;colab-setup&#xA;ちなみに&#xA;sshでつなげるときはこんな感じで LD_LIBRARY_PATH を変えたほうが良い&#xA;Host colab User root ProxyCommand colab ssh --proxy-mode -s colab StrictHostKeyChecking no UserKnownHostsFile /dev/null RequestTTY yes RemoteCommand export LD_LIBRARY_PATH=/usr/lib64-nvidia${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}; cd /content 2&amp;gt;/dev/null; exec bash -l </description>
     </item>
     <item>
       <title>gcloudの再認証が必要になった</title>
