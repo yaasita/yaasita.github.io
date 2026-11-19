@@ -6,8 +6,15 @@
     <description>Recent content in 2026 on # cd ~yaasita</description>
     <generator>Hugo</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 24 Oct 2026 03:05:41 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 03:13:22 +0900</lastBuildDate>
     <atom:link href="https://yaasita.github.io/archives/2026/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>panasonicのお掃除エアコン自動排出方式は止めといたほうが良い</title>
+      <link>https://yaasita.github.io/2026/11/20/aircon/</link>
+      <pubDate>Fri, 20 Nov 2026 03:13:22 +0900</pubDate>
+      <guid>https://yaasita.github.io/2026/11/20/aircon/</guid>
+      <description>CS-EX368A-W&#xA;CS-EX362D-W&#xA;を使ったことがあります&#xA;どちらもフィルターお掃除機能付きでホコリ自動排出方式です&#xA;CS-EX362D-W は5年も持ちませんでした&#xA;そもそも、ホコリを排出するホースを余計に通さなきゃいけないし、以下のようにホースの耐久性は低くすぐに壊れます&#xA;キャップはすぐに外れて、ホースは根本から切れてます&#xA;あとお掃除機能についてはすぐにホコリが詰まって、使用できなくなります&#xA;詰まるまで1年と持たないと思います&#xA;もうフィルター掃除機能の無いエアコンを買うことにしました</description>
+    </item>
     <item>
       <title>PS2の改造コードをPCSX2で使えるようにする</title>
       <link>https://yaasita.github.io/2026/10/24/ps2cheat/</link>

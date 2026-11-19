@@ -6,8 +6,15 @@
     <description>Recent content in Life on # cd ~yaasita</description>
     <generator>Hugo</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 12 Aug 2026 06:19:44 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 03:13:22 +0900</lastBuildDate>
     <atom:link href="https://yaasita.github.io/categories/life/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>panasonicのお掃除エアコン自動排出方式は止めといたほうが良い</title>
+      <link>https://yaasita.github.io/2026/11/20/aircon/</link>
+      <pubDate>Fri, 20 Nov 2026 03:13:22 +0900</pubDate>
+      <guid>https://yaasita.github.io/2026/11/20/aircon/</guid>
+      <description>CS-EX368A-W&#xA;CS-EX362D-W&#xA;を使ったことがあります&#xA;どちらもフィルターお掃除機能付きでホコリ自動排出方式です&#xA;CS-EX362D-W は5年も持ちませんでした&#xA;そもそも、ホコリを排出するホースを余計に通さなきゃいけないし、以下のようにホースの耐久性は低くすぐに壊れます&#xA;キャップはすぐに外れて、ホースは根本から切れてます&#xA;あとお掃除機能についてはすぐにホコリが詰まって、使用できなくなります&#xA;詰まるまで1年と持たないと思います&#xA;もうフィルター掃除機能の無いエアコンを買うことにしました</description>
+    </item>
     <item>
       <title>ポモドーロテクニック用タイマー</title>
       <link>https://yaasita.github.io/2026/08/12/pomodoro/</link>
@@ -140,13 +147,6 @@
       <pubDate>Sat, 20 Dec 2014 14:47:00 +0900</pubDate>
       <guid>https://yaasita.github.io/2014/12/20/kaomoji/</guid>
       <description>http://matome.naver.jp/odai/2139210846915545101</description>
-    </item>
-    <item>
-      <title>闇SIer</title>
-      <link>https://yaasita.github.io/2014/09/11/yami_sier/</link>
-      <pubDate>Thu, 11 Sep 2014 02:53:00 +0900</pubDate>
-      <guid>https://yaasita.github.io/2014/09/11/yami_sier/</guid>
-      <description> 闇SIer 元ファイル </description>
     </item>
   </channel>
 </rss>
