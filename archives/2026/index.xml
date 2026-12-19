@@ -6,8 +6,15 @@
     <description>Recent content in 2026 on # cd ~yaasita</description>
     <generator>Hugo</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 20 Nov 2026 03:13:22 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:59:04 +0900</lastBuildDate>
     <atom:link href="https://yaasita.github.io/archives/2026/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>conkyを使う</title>
+      <link>https://yaasita.github.io/2026/12/20/conky/</link>
+      <pubDate>Sun, 20 Dec 2026 01:59:04 +0900</pubDate>
+      <guid>https://yaasita.github.io/2026/12/20/conky/</guid>
+      <description>こんな感じでいろいろ表示できてなんというか&#xA;テンション上がる&#xA;この辺みながらAIに言えばいい感じの作ってくれるでしょう&#xA;https://github.com/brndnmtthws/conky/wiki/Configs</description>
+    </item>
     <item>
       <title>panasonicのお掃除エアコン自動排出方式は止めといたほうが良い</title>
       <link>https://yaasita.github.io/2026/11/20/aircon/</link>
