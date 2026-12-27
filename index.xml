@@ -6,8 +6,15 @@
     <description>Recent content on # cd ~yaasita</description>
     <generator>Hugo</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:59:04 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:11:45 +0900</lastBuildDate>
     <atom:link href="https://yaasita.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FF12の強い武器</title>
+      <link>https://yaasita.github.io/2026/12/28/ff12-buki/</link>
+      <pubDate>Mon, 28 Dec 2026 01:11:45 +0900</pubDate>
+      <guid>https://yaasita.github.io/2026/12/28/ff12-buki/</guid>
+      <description>geminiに聞いた&#xA;片手剣（万能・安定） 強み：盾を同時に装備できる唯一の主力武器。攻撃速度も速く、癖がなくて扱いやすい。 使いどころ：道中の雑魚戦、盾役（デコイ役）に持たせる基本装備。終盤は聖属性の「エクスカリバー」がアンデッド系に無双します。 槍（高火力・対空） 強み：純粋な単発攻撃力が非常に高く、しかも飛行タイプの敵にもそのまま攻撃が当たる。 使いどころ：序盤〜終盤までずっと強い純粋アタッカー用。最速入手できる「最強の矛」があれば、中盤からゲームバランスが崩壊するレベルの火力が出ます。 刀（連撃特化のボス戦用エース） 強み：他の武器に比べて連撃（コンボ）の発生率が圧倒的に高い。ダメージ計算に「力」だけでなく「魔力」も少し関わる。 使いどころ：HPが膨大なボス・モブ戦。終盤に「マサムネ」＋「源氏の小手」を装備すると、1ターンに何度も斬りつけて9999ダメージを連発する最強のダメージソースになります。 銃（防御無視の固定ダメージ） 強み：敵の防御力を完全に無視し、さらに距離を離して安全な場所から攻撃できる（飛行敵もOK）。 使いどころ：物理防御が異常に硬い敵（プリン系・エレメント系など）や、レベルが低い状態での格上狩り。ダメージ計算にキャラのステータスが一切関係しないため、誰が持っても同じ火力が出せます（終盤の「フォーマルハウト」は破格の強さ）。 </description>
+    </item>
     <item>
       <title>conkyを使う</title>
       <link>https://yaasita.github.io/2026/12/20/conky/</link>
@@ -140,13 +147,6 @@
       <pubDate>Mon, 11 Aug 2025 04:43:38 +0900</pubDate>
       <guid>https://yaasita.github.io/2025/08/11/preload/</guid>
       <description>なんとなくdebianに入れてたpreload&#xA;設定はこんな感じ /etc/preload.conf&#xA;意味あるか測定してみた&#xA;測定はtimeコマンド経由で以下の条件を満たしたらウィンドウを閉じてrealtimeを比較&#xA;firefox: ホームメニューが出るまで chrome: ホームメニューが出るまで thunderbird: 受信ボックスが見れるまで preloadあり 2025/07/21 (月) 14:52:42&#xA;firefox-esr: 0m24.578s&#xA;google-chrome-stable: 0m35.277s&#xA;thunderbird: 0m24.932s&#xA;2025/07/22 (火) 04:04:37&#xA;firefox-esr: 0m21.119s&#xA;google-chrome-stable: 0m34.912s&#xA;thunderbird: 0m24.668s&#xA;2025/07/27 (日) 02:51:35&#xA;firefox-esr: 0m12.906s&#xA;google-chrome-stable: 0m15.793s&#xA;thunderbird: 0m20.732s&#xA;2025/07/27 (日) 17:10:02&#xA;firefox-esr: 0m21.614s&#xA;google-chrome-stable: 0m38.979s&#xA;thunderbird: 0m25.449s&#xA;preloadなし 2025/08/03 (日) 02:16:58&#xA;firefox-esr: 0m21.507s&#xA;google-chrome-stable: 0m14.986s&#xA;thunderbird: 0m11.729s&#xA;2025/08/11 (月) 04:38:53&#xA;firefox-esr: 0m22.632s&#xA;google-chrome-stable: 0m36.524s&#xA;thunderbird: 0m21.813s&#xA;結論 自分の環境だと意味なさそうなので止めた</description>
-    </item>
-    <item>
-      <title>TVerをLinuxで見る</title>
-      <link>https://yaasita.github.io/2025/07/20/tver-with-linux/</link>
-      <pubDate>Sun, 20 Jul 2025 00:48:32 +0900</pubDate>
-      <guid>https://yaasita.github.io/2025/07/20/tver-with-linux/</guid>
-      <description>firefox(esr)ならそのまま見れるけど、chromeだとPC判定されなくて&amp;quot;アプリで視聴する&amp;quot;ボタンになってしまう&#xA;User-Agentとか、クライアントヒントを以下のように設定すればOK&#xA;header value Sec-Ch-Ua &amp;ldquo;Not)A;Brand&amp;rdquo;;v=&amp;ldquo;8&amp;rdquo;, &amp;ldquo;Chromium&amp;rdquo;;v=&amp;ldquo;138&amp;rdquo;, &amp;ldquo;Google Chrome&amp;rdquo;;v=&amp;ldquo;138&amp;rdquo; Sec-Ch-Ua-Mobile ?0 Sec-Ch-Ua-Platform &amp;ldquo;Windows&amp;rdquo; User-Agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 chrome dev tool -&amp;gt; 設定 -&amp;gt; デバイスで設定</description>
     </item>
   </channel>
 </rss>
